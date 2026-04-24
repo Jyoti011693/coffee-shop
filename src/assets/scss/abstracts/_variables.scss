@@ -1,0 +1,24 @@
+// This file contains all the SCSS variables used throughout the project.
+
+// Example of SCSS variables
+$primary:#30261C;
+$secondary:#FFFFFF;
+$dark:#2A0000;
+
+// all for common id padding
+$sections:home,icon,our-coffee,beans,footer;
+@each $sect in $sections {
+  ##{$sect} {
+    padding: 20px 50px;
+  }
+}
+.custom-input {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}

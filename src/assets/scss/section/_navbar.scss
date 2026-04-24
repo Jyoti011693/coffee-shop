@@ -1,0 +1,26 @@
+@use "../abstracts/variables" as *;
+
+.navbar-nav .nav-link {
+    color: $secondary;
+    font-size: small;
+    margin: 10px;
+    text-transform: uppercase;
+    border-bottom: 2px solid transparent;
+    &:hover{
+        border-bottom: 2px solid bisque;
+        color: bisque;
+        border-radius: 10px;
+    }
+}
+.navbar-brand {
+    color: $secondary;
+    font-size: 20px;
+    font-weight: bold;
+}
+.navbar{
+margin-top: -20px;
+}
+.navbar-toggler {
+  border-color: white;
+  background-color: black;
+}

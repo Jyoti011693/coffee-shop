@@ -1,0 +1,39 @@
+@use "../abstracts/variables" as *;
+
+.home-text {
+   margin-top: 80px;
+   max-width: 300px;
+   width: 100%;
+   color: $secondary;
+}
+
+#our-coffee {
+    color: $primary !important;
+    h5{
+        font-weight:bold;
+    }
+    p{
+        font-weight: 500;
+    }
+    span{
+color: $dark;
+font-weight: 600;
+    }
+}
+h1{
+    font-family: emoji;
+}
+#our-coffee h1{
+        text-transform: uppercase;
+    padding: 10px;
+    margin: 0;
+}
+#coffee-beans h1{
+    font-size: 30px;
+    color: black;
+}
+h4{
+    text-transform: uppercase;
+    font-family: serif;
+    font-size: 15px;
+}

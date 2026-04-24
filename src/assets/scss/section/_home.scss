@@ -1,0 +1,9 @@
+@use "../abstracts/variables" as *;
+#home {
+  background: url("../image/home.png") no-repeat center center;
+  background-size: cover;
+ min-height: 100vh;   // 🔥 IMPORTANT (height hatao)
+  width: 100%;
+
+
+}
